@@ -1,0 +1,246 @@
+Rows: 2790
+Features count: 242
+
+Columns:
+- price
+- rooms
+- area
+- floor
+- floors_total
+- metro
+- url
+- metro_time
+- floor_ratio
+- target
+- rooms_cat_3
+- rooms_cat_4+
+- rooms_cat_studio/1
+- metro_station_Автозаводская
+- metro_station_Академическая
+- metro_station_Александровский сад
+- metro_station_Алексеевская
+- metro_station_Алма-Атинская
+- metro_station_Алтуфьево
+- metro_station_Аминьевская
+- metro_station_Аннино
+- metro_station_Апрелевка
+- metro_station_Арбатская
+- metro_station_Аэропорт
+- metro_station_Бабушкинская
+- metro_station_Багратионовская
+- metro_station_Баррикадная
+- metro_station_Бауманская
+- metro_station_Беговая
+- metro_station_Белокаменная
+- metro_station_Беломорская
+- metro_station_Белорусская
+- metro_station_Беляево
+- metro_station_Библиотека им. Ленина
+- metro_station_Борисово
+- metro_station_Ботанический сад
+- metro_station_Братиславская
+- metro_station_Бульвар Генерала Карбышева
+- metro_station_Бульвар Дмитрия Донского
+- metro_station_Бульвар Рокоссовского
+- metro_station_Бунинская аллея
+- metro_station_Бутырская
+- metro_station_ВДНХ
+- metro_station_Верхние Лихоборы
+- metro_station_Верхние котлы
+- metro_station_Владыкино
+- metro_station_Водный стадион
+- metro_station_Войковская
+- metro_station_Волгоградский проспект
+- metro_station_Воробьёвы горы
+- metro_station_Воронцовская
+- metro_station_Выхино
+- metro_station_Генерала Тюленева
+- metro_station_Говорово
+- metro_station_Грачёвская
+- metro_station_Давыдково
+- metro_station_Дегунино
+- metro_station_Деловой центр
+- metro_station_Депо
+- metro_station_Динамо
+- metro_station_Дмитровская
+- metro_station_Добрынинская
+- metro_station_Достоевская
+- metro_station_Дубровка
+- metro_station_Ещё фото
+- metro_station_Жулебино
+- metro_station_ЗИЛ
+- metro_station_Зорге
+- metro_station_Зюзино
+- metro_station_Калужская
+- metro_station_Кантемировская
+- metro_station_Киевская
+- metro_station_Китай-город
+- metro_station_Кожуховская
+- metro_station_Кокошкино
+- metro_station_Коломенская
+- metro_station_Коммунарка
+- metro_station_Комсомольская
+- metro_station_Коньково
+- metro_station_Коптево
+- metro_station_Краснопресненская
+- metro_station_Красносельская
+- metro_station_Красные ворота
+- metro_station_Красный Строитель
+- metro_station_Крестьянская застава
+- metro_station_Кропоткинская
+- metro_station_Крылатское
+- metro_station_Крымская
+- metro_station_Крёкшино
+- metro_station_Кузнецкий мост
+- metro_station_Кузьминки
+- metro_station_Кунцевская
+- metro_station_Курская
+- metro_station_Курьяново
+- metro_station_Кутузовская
+- metro_station_Ленинский проспект
+- metro_station_Лесопарковая
+- metro_station_Лефортово
+- metro_station_Лианозово
+- metro_station_Локомотив
+- metro_station_Ломоносовский проспект
+- metro_station_Лубянка
+- metro_station_Лужники
+- metro_station_Лухмановская
+- metro_station_Люблино
+- metro_station_Марксистская
+- metro_station_Марьина Роща
+- metro_station_Марьино
+- metro_station_Матвеевская
+- metro_station_Маяковская
+- metro_station_Медведково
+- metro_station_Минская
+- metro_station_Митино
+- metro_station_Мичуринский проспект
+- metro_station_Мнёвники
+- metro_station_Молодёжная
+- metro_station_Москва-Сити
+- metro_station_Москворечье
+- metro_station_Моссельмаш
+- metro_station_Мякинино
+- metro_station_Нагатинская
+- metro_station_Нагорная
+- metro_station_Народное Ополчение
+- metro_station_Некрасовка
+- metro_station_Нижегородская
+- metro_station_Новаторская
+- metro_station_Новогиреево
+- metro_station_Новокузнецкая
+- metro_station_Новомосковская
+- metro_station_Новопеределкино
+- metro_station_Новоподрезково
+- metro_station_Новослободская
+- metro_station_Новохохловская
+- metro_station_Новые Черёмушки
+- metro_station_Озёрная
+- metro_station_Окружная
+- metro_station_Окская
+- metro_station_Октябрьская
+- metro_station_Октябрьское поле
+- metro_station_Ольховая
+- metro_station_Остафьево
+- metro_station_Отрадное
+- metro_station_Охотный ряд
+- metro_station_Очаково
+- metro_station_Павелецкая
+- metro_station_Панфиловская
+- metro_station_Парк Культуры
+- metro_station_Парк Победы
+- metro_station_Партизанская
+- metro_station_Первомайская
+- metro_station_Перерва
+- metro_station_Перово
+- metro_station_Петровский Парк
+- metro_station_Петровско-Разумовская
+- metro_station_Планерная
+- metro_station_Площадь Ильича
+- metro_station_Поклонная
+- metro_station_Полежаевская
+- metro_station_Полянка
+- metro_station_Потапово
+- metro_station_Пражская
+- metro_station_Преображенская площадь
+- metro_station_Прокшино
+- metro_station_Пролетарская
+- metro_station_Проспект Вернадского
+- metro_station_Проспект Мира
+- metro_station_Профсоюзная
+- metro_station_Пушкинская
+- metro_station_Пятницкое шоссе
+- metro_station_Рабочий посёлок
+- metro_station_Раменки
+- metro_station_Рассказовка
+- metro_station_Речной вокзал
+- metro_station_Ростокино
+- metro_station_Румянцево
+- metro_station_Савёловская
+- metro_station_Саларьево
+- metro_station_Свиблово
+- metro_station_Севастопольская
+- metro_station_Селигерская
+- metro_station_Семёновская
+- metro_station_Серп и Молот
+- metro_station_Серпуховская
+- metro_station_Сетунь
+- metro_station_Силикатная
+- metro_station_Славянский бульвар
+- metro_station_Смоленская
+- metro_station_Сокол
+- metro_station_Сокольники
+- metro_station_Солнцево
+- metro_station_Спартак
+- metro_station_Спортивная
+- metro_station_Сретенский бульвар
+- metro_station_Стрешнево
+- metro_station_Строгино
+- metro_station_Студенческая
+- metro_station_Сухаревская
+- metro_station_Сходненская
+- metro_station_Таганская
+- metro_station_Тверская
+- metro_station_Театральная
+- metro_station_Текстильщики
+- metro_station_Терехово
+- metro_station_Тимирязевская
+- metro_station_Третьяковская
+- metro_station_Трикотажная
+- metro_station_Тропарёво
+- metro_station_Трубная
+- metro_station_Тульская
+- metro_station_Тургеневская
+- metro_station_Тёплый Стан
+- metro_station_Улица 1905 года
+- metro_station_Улица Академика Янгеля
+- metro_station_Улица Горчакова
+- metro_station_Университет
+- metro_station_Филатов Луг
+- metro_station_Фили
+- metro_station_Филёвский парк
+- metro_station_Фонвизинская
+- metro_station_Фрунзенская
+- metro_station_Ховрино
+- metro_station_Хорошёво
+- metro_station_ЦСКА
+- metro_station_Царицыно
+- metro_station_Цветной бульвар
+- metro_station_Черкизовская
+- metro_station_Чеховская
+- metro_station_Чистые пруды
+- metro_station_Чкаловская
+- metro_station_Чухлинка
+- metro_station_Шаболовская
+- metro_station_Шелепиха
+- metro_station_Шипиловская
+- metro_station_Шоссе Энтузиастов
+- metro_station_Щербинка
+- metro_station_Щукинская
+- metro_station_Щёлковская
+- metro_station_Электрозаводская
+- metro_station_Юго-Восточная
+- metro_station_Юго-Западная
+- metro_station_Южная
+- metro_station_Ясенево
