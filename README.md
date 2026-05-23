@@ -3,7 +3,7 @@
 
 **Студент:** [Маслова Татьяна Максимовна / Student ID]
 
-**Группа:** [БИВ231]
+**Группа:** [БИВ 231]
 
 
 ## Оглавление
@@ -59,6 +59,10 @@
 │   └── report.md               # Финальный отчет
 ├── src
 │   ├── parser.py               # Парсинг данных
+│   ├── api.py                  # fast api
+│   ├── bot.py                  # TG бот
+│   ├── model.py                # обучение модели
+│   ├── model.py                # предсказание цены
 │   └── preparing_data.py       # Подготовка данных
 ├── tests
 │   └── test.py
@@ -81,6 +85,13 @@ source .venv/bin/activate   # Linux/macOS
 
 # 3. Установить зависимости
 pip install -r requirements.txt
+
+# 4. Перейти в папку src и запустить api
+cd src
+uvicorn api:app --reload
+
+# 5. Открыть дополнительный терминал и запустить бота (+ необходимо вставить свой токен в скрипте bot.py)
+python bot.py
 ```
 
 ## Данные
